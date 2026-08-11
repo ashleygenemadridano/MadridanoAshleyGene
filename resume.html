@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Ashley Gene</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f172a; 
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    
+    header.navbar, nav.navbar {
+      background-color: rgba(15, 23, 42, 0.8) !important;
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .navbar-brand {
+      color: #fff !important;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-accent {
+      color: #3b82f6;
+    }
+
+    .nav-link {
+      color: #94a3b8 !important;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: #fff !important;
+    }
+
+    
+    main {
+      background: radial-gradient(circle at 50% 30%, rgba(59, 130, 246, 0.04) 0%, rgba(15, 23, 42, 0) 60%);
+    }
+
+    
+    .resume-card {
+      background-color: rgba(30, 41, 59, 0.4) !important;
+      border: 1px solid rgba(255, 255, 255, 0.06) !important;
+      border-radius: 16px !important;
+      padding: 2.2rem !important;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      
+      
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    
+    .resume-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(59, 130, 246, 0.35) !important;
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+    }
+
+    
+    .education-block {
+      border-left: 3px solid #3b82f6;
+      padding-left: 20px;
+    }
+
+    .education-block.style-work {
+      border-left: 3px solid #10b981;
+    }
+
+    
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .info-row:last-child {
+      border-bottom: none;
+    }
+
+    .tracking-wider {
+      letter-spacing: 1.5px;
+    }
+    
+    .tracking-wide {
+      letter-spacing: 0.5px;
+    }
+
+    
+    footer {
+      background-color: #0f172a !important;
+      border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+    }
+    footer p {
+      color: #64748b !important;
+    }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">Ashley Gene<span class="hero-accent">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link text-uppercase small tracking-wide" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-uppercase small tracking-wide" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link text-uppercase small tracking-wide" href="portfolio.html">Interests</a></li>
+          <li class="nav-item"><a class="nav-link active text-uppercase small tracking-wide fw-bold" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link text-uppercase small tracking-wide" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <main class="container py-5 my-auto">
+    <div class="row g-4">
+      
+      
+      <div class="col-lg-4">
+        <div class="card h-100 resume-card">
+          <div class="d-flex align-items-center mb-4">
+            <i class="bi bi-person-badge fs-3 text-primary me-3"></i>
+            <h2 class="fw-bold mb-0 text-white fs-4">Personal Profile</h2>
+          </div>
+          
+          <div class="mt-2">
+            <div class="info-row">
+              <span class="small text-secondary fw-semibold">Name</span>
+              <span class="small text-white fw-medium">Ashley Gene</span>
+            </div>
+            <div class="info-row">
+              <span class="small text-secondary fw-semibold">Age</span>
+              <span class="small text-white fw-medium">20 Years Old</span>
+            </div>
+            <div class="info-row">
+              <span class="small text-secondary fw-semibold">Gender</span>
+              <span class="small text-white fw-medium">Male</span>
+            </div>
+            <div class="info-row">
+              <span class="small text-secondary fw-semibold">Nationality</span>
+              <span class="small text-white fw-medium">Filipino</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-4">
+        <div class="card h-100 resume-card">
+          <div class="d-flex align-items-center mb-4">
+            <i class="bi bi-briefcase fs-3 text-primary me-3"></i>
+            <h2 class="fw-bold mb-0 text-white fs-4">Journey & Studies</h2>
+          </div>
+          
+          <div class="position-relative">
+            
+            <div class="education-block mb-4">
+              <h6 class="fw-bold text-white mb-1">BS in Information Systems</h6>
+              <div class="small fw-semibold mb-2 text-primary opacity-75" style="font-size: 0.75rem;">2023 - Present | Student</div>
+              <p class="text-secondary mb-0" style="font-size: 0.85rem; line-height: 1.6;">
+                Focusing on database architectures, backend systems workflows, and programming paradigms.
+              </p>
+            </div>
+
+            
+            <div class="education-block style-work">
+              <h6 class="fw-bold text-white mb-1">Independent Logistics</h6>
+              <div class="small fw-semibold mb-2 text-success opacity-75" style="font-size: 0.75rem;">2023 - Present | Student Grind</div>
+              <p class="text-secondary mb-0" style="font-size: 0.85rem; line-height: 1.6;">
+                Managing active delivery routes via GrabFood & Foodpanda. Demonstrates elite time allocation skills under real pressure.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      
+      <div class="col-lg-4">
+        <div class="card h-100 resume-card">
+          <div class="d-flex align-items-center mb-4">
+            <i class="bi bi-layers fs-3 text-primary me-3"></i>
+            <h2 class="fw-bold mb-0 text-white fs-4">Core Tech Stack</h2>
+          </div>
+          
+          <div class="row g-3">
+            
+            <div class="col-12">
+              <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.04);">
+                <div class="fw-bold mb-2" style="font-size: 0.75rem; color: #3b82f6; letter-spacing: 0.5px;">FRONTEND DEVELOPMENT</div>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge bg-dark border border-secondary text-white px-2 py-1" style="font-size: 0.75rem;">HTML5 / CSS3</span>
+                  <span class="badge bg-dark border border-secondary text-white px-2 py-1" style="font-size: 0.75rem;">Bootstrap 5</span>
+                  <span class="badge bg-dark border border-secondary text-white px-2 py-1" style="font-size: 0.75rem;">JavaScript</span>
+                </div>
+              </div>
+            </div>
+
+            
+            <div class="col-12">
+              <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.04);">
+                <div class="fw-bold mb-2" style="font-size: 0.75rem; color: #10b981; letter-spacing: 0.5px;">BACKEND & DATA</div>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge bg-dark border border-secondary text-white px-2 py-1" style="font-size: 0.75rem;">SQL / Databases</span>
+                  <span class="badge bg-dark border border-secondary text-white px-2 py-1" style="font-size: 0.75rem;">Data Mining</span>
+                  <span class="badge bg-dark border border-secondary text-white px-2 py-1" style="font-size: 0.75rem;">BPM Workflows</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </main>
+
+  
+  <footer class="text-center py-4 mt-auto">
+    <div class="container">
+      <p class="mb-0 small">&copy; 2026 Ashley Gene. Built with Bootstrap.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
